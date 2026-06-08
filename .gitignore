@@ -1,0 +1,12 @@
+# Dataset
+linear-regression/student_performance_prediction.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
