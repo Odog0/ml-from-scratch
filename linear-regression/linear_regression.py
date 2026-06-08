@@ -29,7 +29,7 @@ print(weights.shape)
 loss_history = []
 
 # perform linear regression
-def linear_regression(X, y, weights, bias, epochs=1000, lr=0.001):
+def linear_regression(X, y, weights, bias, epochs=3000, lr=0.001):
   for i in range(epochs):
     # calculate predictions and errors
     y_pred = X @ weights + bias
@@ -46,6 +46,9 @@ def linear_regression(X, y, weights, bias, epochs=1000, lr=0.001):
     # update weights and bias
     weights -= lr * dw
     bias -= lr * db
+
+    if i % 200 == 0:
+        print(f"Epoch {i}, MSE: {mse}")
 
 linear_regression(X, y, weights, bias)
 
